@@ -1,0 +1,1 @@
+export default function Missing() { return <main className="gate"><div className="gatebox"><h1>Page not found</h1><p>It may have been removed, or your account doesn&apos;t include it.</p><a className="btn primary" href="/">Go to my home page</a></div></main>; }

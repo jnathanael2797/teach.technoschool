@@ -1,0 +1,448 @@
+# ICT | AI & Future Skills | With computational thinking skills
+## Class 1
+Machines that help us; Smart Machines around us; Robots - our Helpers; Machines that can Talk; Machines that can See; Technology at Home; Safety with Smart Devices; My Dream Robot (Project)
+## Class 2
+What is Artificial Intelligence?; Smart Assistance; Face Recognition; Smart Cars; AI in Games; Learning Machine; Responsible Technology; Design a Smart Machine
+## Class 3
+Artificial Intelligence - Basics; Algorithms; Patterns and Logic; Introduction to Coding; Smart Applications; AI in Daily Life; Games using Logic; Coding Mini Game
+## Class 4
+Data; Data Collection; Data Sorting; Pattern Recognition; Introduction to Machine Learning; AI in Healthcare; AI in Agriculture; Data and Decisions
+## Class 5
+How Computers Learn?; Image Recognition; Speech Recognition; AI in Transportation; AI in Education; AI Ethics; AI Project Development; Speech Recognition Project
+## Class 6
+Introduction to Artificial Intelligence; History of AI; AI vs Automation; Types of AI; Data in AI Systems; Machine Learning Basics; AI Applications; AI Activity Project
+## Class 7
+Introduction to Machine Learning; Supervised Learning; Training Data; Image Recognition; Speech Recognition; AI Bias; Responsible AI; ML Project
+## Class 8
+Neural Networks; Computer Vision; Natural Language Processing; Chatbots; AI in Medicine; AI in Environment; AI Ethics; AI Innovative Project
+## Class 9
+AI Project Cycle; Problem Identification; Data Acquisition; Data Exploration; Model Training; Evaluation in AI Models; AI Applications; Building AI Projects
+
+# ICT | CT & AI | As per CBSE curriculum
+## Class 3
+@Computational Thinking: What's in a Name?; Toy Joy; Double Century; Vacation with My Nani Maa; Fun with Shapes; House of Hundreds – I; Raksha Bandhan; Fair Share; House of Hundreds – II; Fun at Class Party!; Filling and Lifting; Give and Take; Time Goes On; The Surajkund Fair
+## Class 4
+@Computational Thinking: Shapes Around Us; Hide and Seek; Patterns Around Us; Thousands Around Us; Sharing and Measuring; Measuring Length; The Cleanest Village; Weigh It, Pour It; Equal Groups; Elephants, Tigers, and Leopards; Fun with Symmetry; Ticking Clocks and Turning Calendar; The Transport Museum; Data Handling
+## Class 5
+@Computational Thinking: We the Travellers – I; Fractions; Angles as Turns; We the Travellers – II; Far and Near; The Dairy Farm; Shapes and Patterns; Weight and Capacity; Coconut Farm; Symmetrical Designs; Grandmother's Quilt; Racing Seconds; Animal Jumps; Maps and Locations; Data Through Pictures
+## Class 6
+@Computational Thinking: Patterns in Mathematics; Lines and Angles; Number Play; Data Handling and Presentation; Prime Time; Perimeter and Area; Fractions; Playing with Constructions; Symmetry; The Other Side of Zero
+@AI: Introduction to AI & Everyday Examples; Basic Data Concepts; Simple Pattern Recognition & Decision Making; Ethics and Digital Responsibility
+## Class 7
+@Computational Thinking: Large Numbers Around Us; Arithmetic Expressions; A Peek Beyond the Point; Expressions using Letter-Numbers; Parallel and Intersecting Lines; Number Play; A Tale of Three Intersecting Lines; Working with Fractions
+@AI: AI Domains; AI in Industries; Data Visualization & Analysis; Ethics & AI Bias Awareness
+## Class 8
+@Computational Thinking: A Square and a Cube; Power Play; A Story of Numbers; Quadrilaterals; Number Play; We Distribute Yet Things Multiply; Proportional Reasoning
+@AI: AI Project Lifecycle (Conceptual); Deeper Dive into AI Applications; Data and Fairness; Ethics and Responsible AI
+
+# ICT | Tech Fusion |
+## Class 1
+Introduction to Computers; Parts of Computer; Knowing Mouse and Keyboard; Working with Keyboard; Mouse Handling Skills With Paint; Digital Etiquette
+## Class 2
+Introduction to Computer; Computer Types and Users; Keyboarding Skills; Typing with Word 2013; Folders and Files Icons; Digital Drawing; Digital Safety
+## Class 3
+Input and Output Devices; Hardware and Software; MS Word 2013; Operating System - An Introduction; Animation and Designing; Basic Internet Awareness; Coding Basics and Scratch; Scratch Programming; AI and Sensors
+## Class 4
+Graphical User Interface; File and Folder; MS PowerPoint 2013; MS Word 2013; More on MS Word 2013; Internet Safety; Block Coding, Pattern and Animation; Storyboarding and Animation Logic; Entertainment and Animation With Artificial Intelligence
+## Class 5
+IPO Cycle and Storage; More on Word 2013; MS PowerPoint 2013; MS Excel 2013; Emerging Technologies; Event Driven Programs; Gaming in Scratch; Artificial Intelligence and Games
+## Class 6
+Cloud Computing; Working with MS Excel; Organizing Data in Excel; Algorithm and Flowchart; Introduction to GIMP; More on GIMP; HTML - An introduction; HTML - Advanced Features; Artificial Intelligence - Machine Learning
+## Class 7
+Cyber Security; MS Excel - Functions & Formulas; MS Excel - Charts; HTML - Forms & Tables; Cascading Style Sheets; Python - An Introduction; Strings and Lists in Python; Role of Operating System; Artificial Intelligence - Computer Vision
+## Class 8
+Emerging Technologies; Introduction to JavaScript; Interactive Web Pages with JavaScript; Flow of Control in Python; Looping in Python; Project Cycle; Integrated Project; Artificial Intelligence - NLP
+
+# ICT | Tech Nova |
+## Class 1
+@The Computer We Use: Computer Parts and Their Uses
+@Mouse Handling Skills: The Computer Mouse; Drawing with Tux Paint
+@Keyboarding Skills: The Computer Keyboard; Typing in MS Word 2021
+@Coding Basics: Introduction to ScratchJr; Animation in ScratchJr
+@Artificial Intelligence: The World of Smart Machines
+## Class 2
+@Understanding Computer Devices: Mouse and Keyboard Basics; Input and Output Devices
+@Tux Paint: Exploring Drawing Tools; Exploring Magic Tools
+@MS Word 2021: Getting Started with Word; Formatting Text
+@ScratchJr: Block by Block; A Story in Blocks
+@Artificial Intelligence: AI and Everyday Machines
+## Class 3
+@A Computer System: The IPO Cycle; Storage & Memory Devices
+@MS Word 2021: Creating and Editing a Document; Formatting a Document
+@Pivot Stick Animator: Creating Simple Animations; Adding More to your Animations
+@Scratch Programming: Getting Started with Scratch; Creating Animations
+@Artificial Intelligence: From Simple Machines to Smart Machines
+## Class 4
+@Windows 11: GUI & Operating Systems; File Management
+@MS Word 2021: Advanced Document Formatting; Creating & Managing Tables
+@MS PowerPoint 2021: Getting Started with Slides; Designing and Presenting Slides
+@Scratch Programming: Exploring More Scratch Blocks; Creating Interactive Games
+@Artificial Intelligence: How Machines Learn and Sense
+## Class 5
+@Computer Networks: Connecting the Digital World; Cloud Storage and Safety
+@RoboMind: A World of Robotics; Basic Robot Programming; Advanced Robot Programming
+@MS Excel 2021: Exploring Spreadsheets; Working with Spreadsheet Data
+@Digital Art with GIMP: Working with Images; Designing Backgrounds and Silhouettes
+@Artificial Intelligence: The Power of Data in AI
+## Class 6
+@Essential Computing Skills: Flowchart & Algorithm; Digital Safety and Security
+@MS Excel 2021: Formulas and Functions; Charts
+@MS Word 2021: Mail Merge
+@MakeCode Arcade: Getting Started; Writing and Testing Programs; Creating Games
+@Artificial Intelligence: The World of Machine Learning
+## Class 7
+@Inside the Computer: Number System
+@Database Management: Building Databases with SQL; Working with Data Using SQL; Managing Data and Tables in SQL
+@HTML: Structure & Tags; Lists, Hyperlinks & Images; Cascading Style Sheets
+@Digital Drawing with Krita: Exploring Art Tools; Creating and Editing Digital Art
+@Artificial Intelligence: Natural Language Processing
+## Class 8
+@Innovations & Technology: Emerging Technologies Around Us
+@Database Management: Advanced SQL Queries; SQL Joins
+@Python: Programming Basics; Conditional Statements; Loops and Jump Statements
+@3D Design & Modelling: Exploring FreeCAD and 3D Design; Creating 3D Models with FreeCAD
+@Artificial Intelligence: Computer Vision
+## Class 9
+@Cyber Safety: Digital Citizenship
+@Python: Functions; Strings & String Manipulation; Working with Data Collections; SQL Integration with Python
+@Productivity Tools: LibreOffice Writer; LibreOffice Impress; LibreOffice Calc; LibreOffice Mail Merge
+@Artificial Intelligence: Data Science
+
+# ICT | Tech Nexa |
+## Class 1
+Computer and its Parts; Know Your Keyboard; Know Your Mouse; Introduction to MS Paint; Drawing with Paint Tools; Introduction to MS Word 2019; Typing Alphabets and Numbers; Artificial Intelligence
+## Class 2
+Keyboard & Mouse Skills; Input & Output Devices; Tools in MS Paint; More Fun with MS Paint; Working with MS Word 2019; Practicing typing with MS Word; Artificial Intelligence
+## Class 3
+The IPO Cycle; Storage Devices; Introduction to Scratch 3; More on Scratch 3; Exploring the MS Word 2019 Interface; Editing & Formatting Text; Creating a Stick Figure; Stick Figure Animation; Artificial Intelligence
+## Class 4
+GUI & Operating Systems; Working with MS Word 2019; Enhancing Documents in MS Word 2019; Introduction to MS PowerPoint 2019; Editing & Formatting Presentations; Controlling Sprite in Scratch; Variables & Game in Scratch; Creating Digital Collages; Artificial Intelligence
+## Class 5
+File Management; Exploring the World of Robotics; Programming with RoboMind; Working with MS Word 2019; Reviewing Documents; Working with MS PowerPoint 2019; Animations & Transitions; Enhancing Presentations; Artificial Intelligence
+## Class 6
+Internet Services; MS Word 2019 – Mail Merge; MS Excel 2019 – Introduction; Modifying Worksheets; MS Excel – Formulas; Small Basic – Introduction; Programming with Small Basic; Small Basic – Advanced features; Artificial Intelligence
+## Class 7
+Network & its Components; MS Excel 2019 – Functions; MS Excel 2019 – Charts; HTML – Structure & Tags; HTML – Lists, Hyperlinks & Images; HTML – Cascading Style Sheets; GIMP – Introduction; GIMP – Advanced features; Artificial Intelligence
+## Class 8
+Computer Virus; MS Access 2019 – Introduction to Database; MS Access 2019 – Tables & Queries; MS Access 2019 – Forms & Reports; HTML - Tables and Forms; JavaScript – Introduction; Interactive Web Pages with JavaScript; OpenShot Video Editor – Introduction; OpenShot Video Editor – Advanced; Artificial Intelligence
+## Class 9
+Cyber Security & Cyber Safety; C++ – Introduction; C++ – Conditional Statements & Loops; LibreOffice Writer; LibreOffice Impress; LibreOffice Calc; LibreOffice Mail Merge; PHP – Introduction; PHP – Functions & Arrays; Artificial Intelligence
+
+# ICT | Platinum |
+## Class 1
+@Computer Basics: Exploring Computer; Parts of a Computer
+@Computer Mouse: Computer Mouse; Ergonomics and Mouse Action; Clicking and Types of Mouse
+@Digital Drawing in MS Paint: Introduction to MS Paint; Tools; Working with MS Paint
+@Keyboard: Keyboard and its Types; Types of Keys
+@Typing with WordPad: Exploring WordPad; Practicing typing with WordPad; Using special keys to type
+## Class 2
+@Computer Basics: Exploring Computer; Input Devices; Output Devices
+@IPO Cycle: Input, Process and Output Cycle
+@Processing Device: Central Processing Unit in Action
+@Fun with MS Paint: More Tools in MS Paint; Working with Colors; Three Dimensional (3D) Painting
+@MS Word 2019: Exploring MS Word 2019; Working with Text; Stylizing Word Document
+## Class 3
+@Operating System: Operating System - An Introduction; Functions of Operating System
+@GUI: Interface
+@MS PowerPoint 2019: Exploring MS PowerPoint 2019; Change Slide Appearance; Animation and Transitions
+@Programming with Robomind: Introduction to Programming; Robo Actions; Maps in Robomind
+@Animating Stickfigures: Animation basics; Drawing and Animating Stickfigure
+## Class 4
+@Computer Fundamentals: Memory and Storage Devices; Data and Data Transmission
+@More on MS Word 2019: Microsoft Word 2019; Documenting in Word
+@Tables in MS Word 2019: Working with Tables in Word
+@Robot Automation: Advance Robot Actions; Loops and Conditions; Map Creation in RoboMind
+@Computer Artist: Introduction to GIMP program; Image editing in GIMP; Creating GIFs
+## Class 5
+@Internet Security: Internet Security Threats
+@Basic Programming Logic: Flowcharts and Algorithms
+@MS Word 2019: Mail Merge in MS Word
+@Code in Scratch: Think like a computer; Movement and Looks of Sprites; Triggering events in Scratch; Pen and Sound block
+@Computer Artist advance - GIMP: Advance page settings in GIMP; Colors in GIMP; Silhouettes and Screensavers
+## Class 6
+@Networks and Topology: Networks; Topology and its Types
+@Internet and Cloud Computing: Internet Services; Cloud computing
+@MS Excel 2019: Introduction to MS Excel 2019; Working with a Worksheet; Modifying a Worksheet
+@Code in Scratch: Introduction to Scratch; Events, Controls, Sensing & Operators; Gaming in Scratch
+@Image editing with Photoshop: Introduction to Photoshop; Text Effects in Photoshop
+@Python: Introduction to Python; Variables and Data types
+@Artificial Intelligence: AI in real life - present and future
+## Class 7
+@Cyber Security: Cyber Security Threats; Cyber Safety
+@E-Commerce: Concept of E-Commerce
+@Advance - Photoshop: Image Manipulation in Photoshop; Neon effects
+@MS Excel 2019: Formulas and Functions; Charts in MS Excel 2019; Macros
+@HTML: Structure and Basic Tags; Working with Types of Tags; Lists, Hyperlinks and Images
+@Python: Strings, Lists and Control Flow
+@Artificial Intelligence: AI for public infrastructure design & development
+## Class 8
+@Number System: Data Representation in Computers; Arithmetic Operations
+@Python: Python - an Introduction; Loops; Dictionaries; Functions
+@Structured Query Language (SQL): Introduction to SQL; Creating Databases & Tables; Data Insertion & Selection Operation
+@Expression Web 4: Creating Web Pages; Creating Web Sites
+@Artificial Intelligence: Artificial Intelligence for people development
+## Class 9
+@Number System: Logical Operators
+@Data Science: Introduction to Data Science; More on Data Science
+@SQL Advance: Introduction to SQL and Data Querying; Data Definition and Manipulation; Data Ordering in SQL
+@C++ Programming: Object Oriented Programming Concepts; Basics C++ Program; Introduction to Program Development; Basic Object Oriented Programming
+@Python: List Manipulation; File Handling
+@Creative Office Applications: Open Office Writer; Open Office Calc; Open Office Impress; Mail Merge in Open Office
+@Artificial Intelligence: Domains of AI and Machine Learning
+
+# ICT | Gold |
+## Class 1
+@Compexplore: Exploring the World of Computers; Types of Computers
+@Mouse Handling Skills: Mouse and its Types; Learn to use the Mouse using Paint; Mouse Handling Skills using Paint; Tools
+@Keyboarding Skills: Keyboard & its Types; Learn to use the Keyboard using WordPad
+## Class 2
+@Supporting Devices of a Computer: The Devices; Input Devices; Output Devices; Storage Devices
+@Tux Paint: Knowing Tux paint; Color Grafix; Creating Magic; Other Tools
+@Keyboarding Skills: Story Writing using WordPad
+## Class 3
+@Computer over the Years: Development of Electronic Computers; Artificial Intelligence; AI - Mathemagic
+@The LOGO Craze: Computer Program and LOGO Screen; Commando de Turtle; The Turtle Pen; Fun with Maths in LOGO
+@Visual Thinking Skills: Knowing about a Stick Figure; Animating Stick Figures
+## Class 4
+@Compu Fundas: Knowing Windows 10; All about the Internet
+@Digi Animation: Simply Animate; Text Animations
+@Controlling the Robo: The Robo World; Commanding the Robo; Robologic
+@IT Applications Using Word and PowerPoint: Creating Colorful Text using Word 2013; Creating Simple Presentations using PowerPoint 2013
+## Class 5
+@Windows Movie Maker: Creating and Editing Movies; Effects and Transitions; Photomontage using Windows Movie Maker
+@Creative IT Applications: "To do list" using Word 2013; Animating Pictures and Text using PowerPoint 2013
+@Windows Explorer: My Files & Folders
+@It's Just Basic: All about Programming; Variables and Statements
+## Class 6
+@Take care of your Computer: Threats to Computer Security; Security Measures to protect your PC
+@Coffee Cup: The Art of HTML; Designing Forms
+@The Art of 3D Drawing using SketchUp: Exploring SketchUp and its Tools; 3D Drawing
+@IT Applications: Designing Creative Flyers; Excel in Excel 2013
+@Animations using Flash: Flash & Tools; Animation at its Best
+## Class 7
+@Expression Web 4: Creating Web pages; Creating Web sites
+@Lego Digital Designer: Unleash your Imaginations; I'm an Aerospace Engineer
+@Creative Office Applications: Greeting Card and Poster; I'm a Cricket Analyst; Presenting my Ideas Visually
+@Small Basic: Smart Programming; Fun with Compu Maths; Program as you Like; Grafix Fun
+## Class 8
+@Computer Artist: Becoming a Computer Artist; Designer skills; Creating Animated GIFs
+@Visual Programming: VB 2010 Environment; Data types and Tools; Design & Program using Control Statements
+@Creative Applications: Impact of IT in the society; Mobile OS and its Types; General Office Applications
+
+# ICT | ICSE |
+## Class 1
+Computer – A Machine; Uses of a Computer; Parts of a Computer; Using Computers – Do's and Don'ts; Computer Mouse; Computer Keyboard; Storage Devices
+## Class 2
+Computer – An Electronic Device; Role of Computers; Input and Output Devices; Keyboard – Special Keys; Mouse – An Input Device; Introduction to Paint; File Management – An Introduction
+## Class 3
+A Computer System; GUI Operating System – An Introduction; Word Processor – An Introduction; The Internet – An Introduction; Fun with Paint; File Management – Organization of Folders
+## Class 4
+Computers - Storage and Memory Devices; GUI - Operating System – Desktop Management; Tools of Word Processor; The Internet – Web Browser; Presentation Software – An Introduction; Step Wise Thinking; Features of File Management
+## Class 5
+Evolution of Computers; Types of Software; Advanced Features of Word Processor; Presentation Software – Special Effects; An Introduction to Scratch Programming; Internet Services
+## Class 6
+Categories of Computers & Computer Languages; File Management – Organization of Data; Word Processor - Tabular Presentation; Word Processor - Mail Merge; Presentation - Visual Effects; Scratch Programming – Introduction to Game Creation; HTML - An Introduction; Internet - Online Surfing, Threats, E-mail, Google Drive, E-commerce, Blogging and Podcasting
+## Class 7
+Computer - Hardware Components; Number System – An Introduction; Computer Virus; Ethics and Safety Measures in Computing; Spreadsheets - An Introduction; Database and DBMS – An Introduction; HTML – Advanced Features
+## Class 8
+Operating System (OS) and Graphical User Interface (GUI) - Role and Functions; Spreadsheet - Functions and Charts; Algorithms and Flowcharts; Program Coding; App Development; Networks
+## Class 9
+@Computer Applications with BlueJ: Introduction to Object Oriented Programming Concepts and Java; Elementary Concepts of Objects & Classes; Values & Data types; Operators in Java; Input in Java; Mathematical Library Methods; Conditional Constructs in Java; Iterative Constructs in Java; Nested for Loops; Computing & Ethics
+
+# ICT | IT Applications | MS Office with subject integration
+## Level 1
+@Microsoft Word 2010: Hooked up with MS Word 2010; Editing Document; Formatting Text
+@Microsoft Excel 2010: Excel Basics; Editing Worksheet; Working with Sheets
+@Microsoft PowerPoint 2010: PowerPoint Basics; Slide Basics & its Design; Inserting ClipArt
+## Level 2
+@Microsoft Word 2010: Making Text Awesome; Text Alignment; Listing in Style
+@Microsoft Excel 2010: Making Worksheets Awesome; Working with Cells
+@Microsoft PowerPoint 2010: PowerPoint Basics; Working with Images; Presenting the Slide Show
+## Level 3
+@Microsoft Word 2010: Picturesque; Making Classic Data Tables; Creating Graphs in Word Document
+@Microsoft Excel 2010: More with Rows & Columns; Basic Functions; Inserting Pictures in Excel
+@Microsoft PowerPoint 2010: SmartArt; WordArt & Transition in PowerPoint; Creating a Movie
+## Level 4
+@Microsoft Word 2013: Creating Stunning Shapes and Text; WordArt in Text box; Inserting ClipArt and Pictures
+@Microsoft Excel 2013: Working with Worksheets
+@Microsoft PowerPoint 2013: Tasks with Text & Objects; Animating Text & Objects
+## Level 5
+@Microsoft Word 2013: Visual Enchanting
+@Microsoft Excel 2013: Basic Sorting; Filtering; Charts
+@Microsoft PowerPoint 2013: Basic Image Formatting; Working with Shapes; Working with Tables; Tasks with Audio & Video
+## Level 6
+@Microsoft Word 2013: Making Classic Data Tables; Smart & Cool Graphics on the make; Page Layout and Formatting; Mail Merge
+@Microsoft Excel 2013: Working with Formulas; More on Functions; Charts
+@Microsoft PowerPoint 2013: Charts; Working with Audio and Hyperlinks; Working with Animations & Transitions; Slide Show your Presentation
+
+# ICT | IT 402 |
+## Class 9
+@Employability Skills - Part A: Communication Skills - I; Self Management Skills - I; ICT Skills - I; Entrepreneurial Skills - I; Green Skills - I
+@Subject Specific Skills - Part B: Introduction to IT-ITeS Industry; Data Entry & Keyboarding Skills; Digital Documentation; Electronic Spreadsheet; Digital Presentation
+## Class 10
+@Employability Skills - Part A: Communication Skills - II; Self Management Skills - II; Information & Communication Technology Skills - II; Entrepreneurial Skills - II; Green Skills - II
+@Subject Specific Skills - Part B: Digital Documentation (Advanced) Using LibreOffice Writer; Electronic Spreadsheet (Advanced) Using LibreOffice Calc; Database Management System Using LibreOffice Base; Maintain Healthy, Safe and Secure Working Environment
+
+# ICT | Premium |
+## Class 1
+@Compexplorer: Exploring the World of Computers; Types of Computers
+@Mouse & Painting Skills: Mouse and its Types; Parts of Mouse & its Usage; Mousexercises
+@Keyboard and Typing Skills: Keyboard and its Types; Working with WordPad; Create & Open
+## Class 2
+@Computers - In & Out: Working of a Computer; Input Devices - Desktop, Laptop; Output Devices; Storage Devices
+@Tux Paint: Knowing Tux Paint; Drawing Tools; Stories and Cartoons with Stamps; Design as you like
+@Document and Typing Skills: Develop your Typing Skills; Editing Skills
+## Class 3
+@Compubasics: Hardware & Software
+@Word 2013: Word Processing; Word Grafix; Editing in MS Word 2013
+@Design - SketchPad 3D: Exploring SketchUp and its Tools; 3D Drawing
+@Animation - Stick Animator: Drawing & Animating Stickman; Adding Background to the Animation
+## Class 4
+@Compu Fundas: Technologies inside the Computer; Generations of Computers & Digital Lifestyle; Knowing Windows 7
+@Creative IT Applications: Creating Simple Presentations using PowerPoint 2013; Animating Pictures and Text using PowerPoint 2013; PowerPoint Mini Projects; Smart Art
+@Computer Artist: Becoming a Computer Artist
+@The LOGO Craze: Computer Program & LOGO screen; Commando de Turtle; The Turtle Pen
+## Class 5
+@Compu Fundas: Operating Systems for PCs; Operating Systems for Mobile Devices; Introduction to Internet
+@IT Applications: Excel in Excel 2013; Charts in Excel 2013
+@My Collage: Creating Collages; Practice Collaging
+@Stick Animator: Tips & Tricks in Animation
+@Controlling the ROBO: The ROBO World; Commanding the ROBO; Robologic; Astute Researcher
+@Scratch: Scratch Programming; More on Scratch Programming
+
+# ICT | Regular |
+## Class 1
+@Know your Computer: Computer & its Parts; Know your Keyboard; Know your Mouse
+@Splash with MS Paint: About Paint and Pencil; Erase your Drawing; Paint Brush
+@Typing Fun: About WordPad; Text & Numbers
+## Class 2
+@Know your Computer: Keyboarding Skills; Mouse Skills
+@Splash with MS Paint: Fill your Drawing with Colors; Spraying Colors; The Color Eraser
+@Typing Fun: Working with WordPad; Create & Open
+## Class 3
+@Compu Trends: Input Devices; Output Devices
+@Splash with MS Paint: All about Paint; Fun with Tools; Fun with Shapes; Fun with Clipboard Group; Fun with Image Group
+@Visual Thinker: A Stick Figure; Stick Dance
+## Class 4
+@Tux Paint: Getting Started; Working with Tools
+@Windows 7: Changing Desktop and Screen Saver
+@MS PowerPoint 2010: Exploring; Editing and Formatting
+@MS Word 2010: Introduction; Managing Documents
+@My Collage: Creating Collages; Practice Collaging
+## Class 5
+@Computer Fundamentals: Networks & its types; Components and Transmission Modes
+@Artificial Intelligence: Exploring the World of Robotics; Robo Programming
+@MS Word 2010 Tools: Insert Options; Document Review; Paragraph and Font Options
+@MS PowerPoint 2010: Interesting Anims; Show off in Style
+## Class 6
+@Computer Fundamentals: Computer Memory; Functions of Storage & Output Devices
+@Internet Basics: History of the Internet; Google Chrome Toolbar Options
+@MS Word 2010: Introduction; Tables; Mail Merge
+@QBASIC Programming: Logic & Techniques; Constants, Variables and Data Types; Operators; Statements; Loops
+## Class 7
+@MS Excel 2010: Introduction; Working in a Worksheet; Modifying a Worksheet; Formulas; Charts
+@HTML: Structure and Basic Tags; Working with Types of Tags; Lists, Hyperlinks & Images; Cascading Style Sheets
+@Flash: Introduction; Tools; Animations
+## Class 8
+@MS Access 2010: Database; Tables; Queries; Forms; Reports
+@HTML Editor: CoffeeCup - Introduction; CoffeeCup - Designing Forms
+@C++: Object Oriented Programming Concepts; Basics of C++; Introduction to Program Development
+## Class 9
+@PHP: Getting Started with PHP; Basics of PHP; Loops
+@Cyber Security & AI: Cyber Security Threats; Cyber Safety; Artificial Intelligence
+@Creative Office Applications: Open Office Writer; Open Office Calc; Open Office Impress; Mail Merge in Open Office
+
+# ICT | New Regular |
+## Class 1
+@Computer Basics: Parts of a Computer
+@Moussie Cartoon & Paint: Mouse Handling Skills; Draw & Paint using the Mouse
+@Digi Docs: Learn to use the Keyboard with Writer Software; Tools in OOo4Kids
+## Class 2
+@Computer Basics: Know your Computer In & Out; Keyboarding Skills
+@Digital Painting: Introduction to Paint; Tools in Paint
+@Digital Writing: Knowing Notepad; Stylish Notepad
+## Class 3
+@Computer Fundamentals: Input Devices; Output Devices; Input-Output Devices
+@Digital Animation: Stick Figures; Animating Stick Figures
+@Digital Creation: TuxPaint; TuxPaint Drawing Tools; TuxPaint Magic Tools; Other Tools
+## Class 4
+@Computer Fundamental: Memory and Storage devices; Computer Ergonomics
+@Computer Applications: Knowing PowerPoint 2013 & Stylish Presentation; Interesting Anims & Show off in Style
+@Code in Scratch: Think like a computer; Movement and Looks of sprites; Triggering events in Scratch; Pen and Sound blocks
+## Class 5
+@Computer Fundamentals: Networks; Operating Systems
+@Artificial Intelligence: Exploring the World of Robotics; ROBO Programming; Controlling the ROBO
+@Computer Applications: Exploring Word 2013; Managing Word Documents; Visualize your Ideas through Word 2013; Editing and Styling; Tables
+## Class 6
+@Computer Fundamentals: Flowchart & Algorithms; Visual Software for Flowcharts
+@Computer Applications: Pretty Labels & Flyers; Charts; Mail Merge
+@Computer Programming: QBasic Simplified; Control Statements; Loops
+## Class 7
+@Spreadsheets with MS Excel 2013: Introduction; Working with a Worksheet; Modifying a Worksheet; Learning about Formulas; Charts in MS Excel
+@HTML: Structure and Basic tags; Working with Types of Tags; Lists, Hyperlinks & Images; Cascading Style Sheets
+@Flash Animations: Introduction to Flash; Tools in Flash; Animations at its Best
+## Class 8
+@Access Simplified: Database Using Microsoft Access 2013; Tables in MS Access 2013; Queries in MS Access 2013; Forms in MS Access 2013; Reports in MS Access 2013
+@Python: Python - an Introduction; Strings; Lists
+@OpenShot Video Editor: Video Editing Fundamentals; Importing, Organizing & Exporting Media; Cinematography Styles
+## Class 9
+@Python - Advanced: Python - Variables & Data types; Flow Controls; Loops
+@Cyber Security & AI: Cyber Security Threats; Cyber Safety; Artificial Intelligence
+@Creative Office Applications: Open Office Writer; Open Office Calc; Open Office Impress; Mail Merge in Open Office
+
+# ICT | Coding |
+## Class 1
+Computer - Introduction & Parts; Exploring Keyboard; Digi Docs; Exploring Mouse; KidPix; More on KidPix
+## Class 2
+Working of Computer; MS Word 2013; More on MS Word 2013; Introduction to Windows 10; Stick Figures; Animating Stick Figures
+## Class 3
+@Kudo: Introduction to Simple step-by-step problem solving approach; More on Program development; Exploring KUDO; Adding and Editing Characters in Kudo; Adding and Editing Objects in Kudo; Running the Code in Kudo
+## Class 4
+@Scratch 3.0: Computational Thinking & Problem Solving; Movement of Sprites; Sound & Pen; Events & Controls; Sensing & Data; Operators
+## Class 5
+@Robomind: Computational Thinking; The Robo World; Think and Command; Decisions & Loops; Your Maps; Advanced Maps & LEGO
+## Class 6
+@ALICE: Introduction for Algorithms & Flowcharts; Introduction to ALICE; Scene Building; Building a program; Control Structures - "Do Together"; Making Procedural Methods
+
+# ICT | Elite | Single content books
+## Python
+An Introduction; Strings; Lists; Flow Control; Loops; List Manipulation; Dictionaries; Functions; Object Oriented Concepts made easy; Class, Objects & Constructors; Inheritance; File Handling
+## PHP
+Getting started with PHP; Basics of PHP; Loops; Arrays; Form handling in PHP; Form validation
+## C Programming
+First Steps in C; Operators; Conditional Statements in C; Loops; Arrays and Strings; Functions; C using Android
+## C++ Programming
+Object Oriented Concepts made Easy; Basics of C++; Introduction to Program Development; Structures & Functions; Programming in Classes & Objects; Inheritance & its Types; Polymorphism & Overloading; Abstraction & Encapsulation with Access Specifiers; C++ Using Android
+## SQL & Data Science
+Introduction to SQL; Creating Databases & Tables; Data Insertion & Selection Operation; Data Ordering and Manipulation; Joining Tables; Advanced SQL Operations – Part 1; Advanced SQL Operations – Part 2; Introduction to Data Science; More on Data Science
+## HTML5 & JS
+First Steps in HTML; Styling & Text Formatting; Cascading Style Sheets; Lists & Tables; Links & Images; Form & Form Elements; Semantic Elements; Basics of Java Script; Loops & Events
+## VB 2010 & MS Access 2010
+VB 2010 Environment; Data Types & Tools in VB; Tools, Control Statements & Loops in VB; Creating Apps; Database using Microsoft Access 2010; Tables in MS Access 2010; Queries in MS Access 2010; Forms in MS Access 2010; Reports in MS Access 2010; Making Connections
+## Robomind
+Computational Thinking; The Robo World; Think and Command; Decisions & Loops; Your Maps; Advanced Maps & LEGO
+## Scratch
+Computational Thinking & Problem Solving; Movement of Sprites; Sound & Pen; Events & Controls; Sensing & Data; Operators
+## Stick Animator
+Drawing & Animating Stickman; Adding Background to the Animation; Tips & Tricks in Animation; Visual Thinking; Animation with Stykz; Sketching in Stykz with Simple Movements; ICE - Import Create Export
+## Number System, AI & Python
+@Number System: Data Representation in Computers; Arithmetic Operations; Logical Operators
+@Artificial Intelligence: Introduction to AI; Applications of AI; Artificial Intelligence Project Cycle; Domains of AI; Artificial Intelligence Ethics
+@Python: Introduction to Python; Data Types in Python
+## Scratch Simplified
+Introduction to Programming; Motion of Sprites; Looks of Sprites; Sound and Pen
+## Stick Animator Simplified
+Visual Thinking - Stick Figures; Drawing & Animating Stickman; Adding Background to Animation
+## HTML5
+First Steps in HTML; Styling & Text Formatting; Lists & Tables; Links & Images
+## Photoshop
+Exploring the Interface; Common Editing Skills; The Tools Panel; Digital Photo Effects; Digital Text Effects
+## Flash
+Flash & Tools; Animation Techniques; Tweening; Real - Life Animations; Flash Effects & Buttons
+## CorelDRAW
+Basics of CorelDRAW X6; Design your Business; Design your own things; Art of Tracing
+
+# STEAM | STEAM Series 1 | Projects, coding and hands-on activities
+## Level 1
+## Level 2
+## Level 3
