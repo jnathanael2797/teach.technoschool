@@ -8,9 +8,9 @@ import { Reminders } from "@/components/teach";
 import { NavLinks } from "@/components/nav";
 
 const NAV: Record<Role, [string, string, string][]> = {
-  super_admin: [["/overview", "Overview", "home"], ["/users", "Users", "users"], ["/schools", "Schools", "school"], ["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"], ["/settings", "Settings", "gear"]],
-  admin: [["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"]],
-  school: [["/school", "Overview", "home"], ["/teachers", "Teachers", "users"], ["/library", "Books", "book"]],
+  super_admin: [["/overview", "Overview", "home"], ["/users", "Users", "users"], ["/schools", "Schools", "school"], ["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"], ["/reports", "Reports", "chart"], ["/settings", "Settings", "gear"]],
+  admin: [["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"], ["/reports", "Reports", "chart"]],
+  school: [["/school", "Overview", "home"], ["/teachers/new", "Add a teacher", "plus"], ["/teachers", "Teachers", "users"], ["/library", "Books", "book"]],
   teacher: [["/teach", "Today", "home"], ["/library", "My books", "book"], ["/timetable", "Timetable", "calendar"]],
 };
 // Plain links, not client-side ones: the browser must not keep these pages where a Back press in class could show them.

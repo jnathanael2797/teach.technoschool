@@ -21,15 +21,16 @@ const warn = (name: string) => {
 };
 const size = (n: number) => (n > 1e9 ? `${(n / 1e9).toFixed(2)} GB` : n > 1e6 ? `${(n / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1e3))} KB`);
 const TYPES = ["ebook", "ppt", "cbt", "video", "aid", "template", "worksheet", "code", "guide"];
+const LABEL = (k: string) => (k === "ebook" ? "E-book (whole book)" : KINDS[k]);
 
-export function Uploader({ bookId, chapters, userId, local, ready, program = "ICT" }: { bookId: number; chapters: Ch[]; userId: number; local: boolean; ready: boolean; program?: string }) {
+export function Uploader({ bookId, chapters, userId, local, ready, program = "ICT", initialChapter = 0 }: { bookId: number; chapters: Ch[]; userId: number; local: boolean; ready: boolean; program?: string; initialChapter?: number }) {
   const router = useRouter();
   const pick = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<"file" | "link" | "quiz">("file");
   const [items, setItems] = useState<Item[]>([]);
   const [busy, setBusy] = useState(false);
   const [r, setR] = useState<Result | null>(null);
-  const [chapterId, setChapter] = useState(0);
+  const [chapterId, setChapter] = useState(initialChapter);
   const [kind, setKind] = useState("");
   const [title, setTitle] = useState("");
   const [url, setUrl] = useState("");
@@ -60,6 +61,7 @@ export function Uploader({ bookId, chapters, userId, local, ready, program = "IC
   async function uploadAll() {
     const todo = items.filter((x) => x.state === "ready" || x.state === "failed");
     if (!todo.length) return setR({ error: "Choose one or more files first." });
+    if (!chapterId && todo.some((x) => x.kind !== "ebook")) return setR({ error: "Choose the chapter these files belong to. Only e-books go with the whole book." });
     setBusy(true); setR(null);
     let ok = 0;
     for (const it of todo) {
@@ -88,6 +90,7 @@ export function Uploader({ bookId, chapters, userId, local, ready, program = "IC
     router.refresh();
   }
   async function saveOther() {
+    if (!chapterId) return setR({ error: "Choose the chapter this belongs to." });
     setBusy(true); setR(null);
     try {
       const out = await addMaterial({ bookId, chapterId: chapterId || null, downloadable, inClass, kind: mode === "quiz" ? "test" : kind || (program === "STEAM" ? "video" : "cbt"), title, ...(mode === "quiz" ? { quiz } : { url }) });
@@ -111,15 +114,15 @@ export function Uploader({ bookId, chapters, userId, local, ready, program = "IC
       </div>
 
       <label className="field">Which chapter is it for?
-        <select value={chapterId} onChange={(e) => setChapter(Number(e.target.value))}>
-          <option value={0}>Whole book (not one chapter)</option>
+        <select value={chapterId} onChange={(e) => setChapter(Number(e.target.value))} className={!chapterId && (mode !== "file" || items.some((x) => x.state !== "done" && x.kind !== "ebook")) ? "need" : ""}>
+          <option value={0}>Choose a chapter</option>
           {groups.map((g, i) => g.unit ? <optgroup key={i} label={g.unit}>{g.list.map((c) => <option key={c.id} value={c.id}>{c.n}. {c.title}</option>)}</optgroup> : g.list.map((c) => <option key={c.id} value={c.id}>{c.n}. {c.title}</option>))}
-        </select></label>
+        </select><small>E-books always go with the whole book, so they don&apos;t need a chapter.</small></label>
 
       {mode !== "quiz" && <fieldset className="types"><legend>What kind of material?</legend>
         <div className="typegrid">
           {mode === "file" && <label className="type auto"><input type="radio" name="kind" checked={kind === ""} onChange={() => chooseKind("")} /><span>Decide from each file</span></label>}
-          {TYPES.map((k) => <label key={k} className={`type k-${k}`}><input type="radio" name="kind" checked={kind === k} onChange={() => chooseKind(k)} /><span>{KINDS[k]}</span></label>)}
+          {TYPES.filter((k) => mode === "file" || k !== "ebook").map((k) => <label key={k} className={`type k-${k}`}><input type="radio" name="kind" checked={kind === k} onChange={() => chooseKind(k)} /><span>{LABEL(k)}</span></label>)}
         </div></fieldset>}
 
       {mode === "file" && (!ready ? <div className="msg bad">File storage isn&apos;t connected yet. Links and practice tests work now.</div> : <>

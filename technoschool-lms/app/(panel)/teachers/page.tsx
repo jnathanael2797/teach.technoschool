@@ -10,7 +10,7 @@ export default async function Teachers() {
   const used = list.filter((t) => t.active).length;
   return (
     <>
-      <h1>Teachers</h1><p className="lead">{used} of {s!.user_limit} teacher places used.</p>
+      <div className="top"><h1>Teachers</h1>{used < s!.user_limit && <a className="btn primary big" href="/teachers/new">Add a teacher</a>}</div><p className="lead">{used} of {s!.user_limit} teacher places used.</p>
       <TeacherTable list={list} />
       {used >= s!.user_limit && <p className="empty">All your teacher places are in use. Switch off a teacher who has left, or ask for more places below.</p>}
       <AddTeacher schoolId={id} books={books} />

@@ -10,7 +10,7 @@ export default async function SchoolHome() {
     q("select s.name series,b.label,b.id,count(*) opens from events e join resources r on r.id=e.resource_id join books b on b.id=r.book_id join series s on s.id=b.series_id where e.school_id=$1 and e.kind='open' and e.at>now()-interval '30 days' group by s.id,b.id order by opens desc limit 8", [id])]);
   return (
     <>
-      <div className="top"><h1>{s!.name}</h1><a className="btn primary" href="/teachers">Add a teacher</a></div>
+      <div className="top"><h1>{s!.name}</h1><a className="btn primary big" href="/teachers/new">Add a teacher</a></div>
       <p className="lead">{teachers.filter((t) => t.active).length} of {s!.user_limit} teacher places used. {s!.books} books available. {s!.valid_until ? `Access until ${day(s!.valid_until)}.` : ""}</p>
       <Guide u={u} />
       <section><h2>How teachers are using TechnoSchool</h2><p className="muted">Materials and classes are counted for the last 30 days.</p><TeacherTable list={teachers} /></section>

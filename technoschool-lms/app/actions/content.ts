@@ -72,6 +72,8 @@ export async function addMaterial(m: NewMaterial): Promise<Result> {
   const title = String(m.title ?? "").trim().slice(0, 200);
   if (!title) return { error: "Give the material a title." };
   if (!(m.kind in KINDS)) return { error: "Choose the type of material." };
+  m.chapterId = m.kind === "ebook" ? null : Number(m.chapterId) || null;
+  if (m.kind !== "ebook" && !m.chapterId) return { error: "Choose the chapter it belongs to. Only e-books are for the whole book." };
   if (m.chapterId && !(await one("select 1 from chapters where id=$1 and book_id=$2", [m.chapterId, b.id]))) return { error: "That chapter isn't in this book." };
   let source = "link", url: string | null = null, quiz: Question[] | null = null;
   if (m.file) {
@@ -104,9 +106,10 @@ async function editable(id: number) {
 }
 export async function editMaterial(id: number, f: FormData): Promise<Result> {
   const r = await editable(id);
-  const title = s(f, "title"), kind = s(f, "kind"), ch = Number(f.get("chapter")) || null;
+  const title = s(f, "title"), kind = s(f, "kind"), ch = kind === "ebook" ? null : Number(f.get("chapter")) || null;
   if (!title) return { error: "Give the material a title." };
   if (!(kind in KINDS)) return { error: "Choose the type of material." };
+  if (kind !== "ebook" && !ch) return { error: "Choose the chapter it belongs to. Only e-books are for the whole book." };
   if (ch && !(await one("select 1 from chapters where id=$1 and book_id=$2", [ch, r.book_id]))) return { error: "That chapter isn't in this book." };
   await q("update resources set title=$2,kind=$3,chapter_id=$4,downloadable=$5,in_class=$6 where id=$1", [id, title, kind, ch, f.get("downloadable") === "on", f.get("in_class") === "on"]);
   refresh();

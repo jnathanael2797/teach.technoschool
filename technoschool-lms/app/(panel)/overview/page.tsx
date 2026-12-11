@@ -31,7 +31,7 @@ export default async function Overview() {
   const kindMax = Math.max(1, ...kinds.map((k) => k.n));
   return (
     <>
-      <div className="top"><h1>Overview</h1><div className="row"><a className="btn" href="/content/upload">Upload materials</a><a className="btn primary" href="/users/new">Create a user</a></div></div>
+      <div className="top"><h1>Overview</h1><div className="row"><a className="btn" href="/reports">Reports</a><a className="btn" href="/content/upload">Upload materials</a><a className="btn primary" href="/users/new">Create a user</a></div></div>
       <Guide u={me} />
       <dl className="stats">
         <div><dt>Schools</dt><dd>{n!.schools}</dd><a href="/schools">See schools</a></div>

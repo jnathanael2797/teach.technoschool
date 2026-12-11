@@ -287,7 +287,7 @@ progress{width:140px;height:10px;accent-color:var(--deep)}
 .pills a.steam[aria-current]{background:var(--burnt);border-color:var(--burnt)}
 .pills.books a{min-width:96px}
 .srow{display:grid;gap:4px}
-.studio{display:grid;gap:26px;grid-template-columns:minmax(0,1fr) 300px;align-items:start}
+.studio{display:grid;gap:26px;grid-template-columns:minmax(0,1fr) 340px;align-items:start}
 .uploader{display:grid;gap:18px;min-width:0}
 .uploader>.btn.primary{justify-self:start}
 .field{max-width:640px}
@@ -313,8 +313,8 @@ progress{width:140px;height:10px;accent-color:var(--deep)}
 .fnote{grid-column:1/-1;font-size:.88rem;color:#8a3500;margin:0}
 .opts{gap:20px}
 .inbook{background:var(--mist);border-radius:12px;padding:16px 18px;display:grid;gap:10px;position:sticky;top:16px;max-height:calc(100vh - 40px);overflow:auto}
-.inbook li{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.94rem}
-.inbook li small{grid-column:1}.inbook .edit{grid-row:1/3;grid-column:2;align-self:center;font-size:.88rem}
+
+
 @media(max-width:1000px){.dash,.studio{grid-template-columns:minmax(0,1fr)}.inbook{position:static;max-height:none}}
 @media(max-width:860px){.filelist li{grid-template-columns:1fr}.fstate{justify-content:flex-start}.meter{grid-template-columns:1fr auto}.meter .track{grid-column:1/-1;grid-row:2}.steps>li{padding-left:36px}}
 
@@ -351,3 +351,39 @@ nav a em{margin-left:auto;font-style:normal;background:var(--burnt);color:#fff;b
   nav a em{position:absolute;top:3px;right:calc(50% - 22px);min-width:18px;height:18px;font-size:.7rem}
   nav a[aria-current]{border-color:var(--orange)}
 }
+.ebooks{background:var(--mist);border-radius:12px;padding:16px 18px!important;border-bottom:0!important;margin-bottom:8px}
+.nomat{padding-left:calc(1.6em + 12px);font-size:.88rem}
+select.need{border-color:var(--burnt)!important;box-shadow:0 0 0 3px #ffe3cf}
+/* Week calendar */
+.weekwrap{overflow-x:auto;border:1.5px solid var(--line);border-radius:12px;padding:12px 12px 14px 4px;background:#fff}
+.weekgrid{display:grid;gap:0 6px;min-width:720px}
+.wday{padding:4px 8px 10px;display:grid;border-bottom:2px solid var(--line)}
+.wday.istoday{border-color:var(--burnt)}.wday.istoday b{color:var(--burnt)}
+.wtimes{position:relative;margin-top:8px}
+.wtimes span{position:absolute;right:6px;transform:translateY(-50%);font-size:.75rem;color:var(--grey);white-space:nowrap}
+.wcol{position:relative;margin-top:8px;background-image:linear-gradient(to bottom,#e3eeec 1px,transparent 1px);border-radius:6px}
+.wcol.istoday{background-color:#fff8f2}
+.blk{position:absolute;left:2px;right:2px;background:var(--mist);border-left:5px solid var(--deep);border-radius:4px 8px 8px 4px;padding:4px 8px;overflow:hidden;display:grid;align-content:start;font-size:.8rem;line-height:1.25}
+.blk b{font-size:.92rem}.blk span{color:var(--grey)}
+.blk.once{border-left-color:#1b5fa8}
+.blk.past{opacity:.55}
+.blk.live{background:#fff0e3;border-left-color:var(--burnt);box-shadow:0 0 0 2px var(--burnt)}
+.blk .link{font-size:.78rem;padding:0;justify-self:start}
+.nowline{position:absolute;left:-4px;right:0;height:2px;background:var(--burnt);z-index:2}
+.nowline:before{content:"";position:absolute;left:-4px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--burnt)}
+.daylist h2{margin-bottom:6px}
+.filterbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:var(--mist);border-radius:12px;padding:14px 16px}
+.filterbar label{min-width:180px}.filterbar select{min-height:44px}
+td .meters .meter{grid-template-columns:minmax(60px,1fr) auto;padding:0}td .meters .mlabel{display:none}
+.cmap{display:grid;gap:6px}
+.cmap>li{border-left:5px solid var(--line);padding:6px 0 6px 10px;display:grid;gap:4px}
+.cmap>li.has{border-left-color:var(--deep)}.cmap>li.gap{border-left-color:#f2b98f}
+.cmap>li.sel{background:#fff;border-radius:0 8px 8px 0;box-shadow:inset 0 0 0 2px var(--burnt);border-left-color:var(--burnt)}
+.cmap>li>div{display:grid}
+.cname{display:grid;grid-template-columns:auto 1fr;gap:0 8px;text-decoration:none;color:var(--ink);font-weight:500}
+.cname span{color:var(--grey);min-width:1.4em;text-align:right}
+.cname small{grid-column:2}
+.cname:hover{color:var(--deep);text-decoration:underline}
+.cmap ul{display:grid;gap:2px;padding-left:22px;font-size:.88rem}
+.cmap ul li{display:block;border:0;padding:0}
+.inbook .cmap .edit{font-size:.82rem;margin-left:4px}

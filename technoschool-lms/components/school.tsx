@@ -23,7 +23,7 @@ export function SchoolFields({ s }: { s?: Row }) {
     </>
   );
 }
-export function AddTeacher({ schoolId, books }: { schoolId: number; books: PickBook[] }) {
+export function AddTeacher({ schoolId, books, openBoth }: { schoolId: number; books: PickBook[]; openBoth?: boolean }) {
   const send = <label className="check"><input type="checkbox" name="send" defaultChecked /> Email the login now</label>;
   return (
     <div className="cols">
@@ -33,7 +33,7 @@ export function AddTeacher({ schoolId, books }: { schoolId: number; books: PickB
           <div className="two"><label>Email<input name="email" type="email" /></label><label>Phone<input name="phone" type="tel" /></label></div>
           <TeacherBooks books={books} selected={[]} all />{send}
         </ActionForm></details>
-      <details className="box"><summary>Add several teachers at once</summary>
+      <details className="box" open={openBoth}><summary>Add several teachers at once</summary>
         <ActionForm action={addTeachers.bind(null, schoolId)} submit="Add all" reset>
           <label>One teacher on each line: name, email, phone<textarea name="list" rows={6} required placeholder={"Anita Rao, anita@example.com, 9800000000\nRavi Kumar, ravi@example.com"} /></label>
           <p className="muted">They get all the school&apos;s books. You can change that for each teacher later.</p>{send}

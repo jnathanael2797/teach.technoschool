@@ -6,7 +6,7 @@ import { localUploads, storageReady } from "@/lib/files";
 import { Uploader } from "@/components/uploader";
 import { Guide } from "@/components/guide";
 export const metadata = { title: "Upload materials" };
-export default async function Upload({ searchParams }: { searchParams: Promise<{ series?: string; book?: string }> }) {
+export default async function Upload({ searchParams }: { searchParams: Promise<{ series?: string; book?: string; chapter?: string }> }) {
   const u = await requireRole("admin", "super_admin"), p = await searchParams;
   const rows = await q(`select s.id sid,s.name,s.program,b.id,b.label,(select count(*) from resources r where r.book_id=b.id and r.school_id is null) n
     from series s join books b on b.series_id=s.id order by s.program,s.sort,b.sort`);
@@ -39,13 +39,27 @@ export default async function Upload({ searchParams }: { searchParams: Promise<{
           <h2>{book ? `Add materials to ${book.series} ${book.label}` : "Add materials"}</h2>
           {book ? (
             <div className="studio">
-              <Uploader key={book.id} bookId={book.id} chapters={chapters as never} userId={u.id} local={localUploads} ready={storageReady} program={book.program} />
-              <div className="inbook"><h3>Already in this book ({company.length})</h3>
-                {company.length ? <ul>{company.map((m) => {
-                  const i = chapters.findIndex((c) => c.id === m.chapter_id);
-                  return <li key={m.id}><a href={`/view/${m.id}`}>{m.title}</a><small>{KINDS[m.kind]}, {i < 0 ? "whole book" : `chapter ${i + 1}`}{!m.in_class && ", hidden on smartboard"}</small><a className="edit" href={`/content/material/${m.id}`}>Edit</a></li>;
-                })}</ul> : <p className="muted">Nothing yet. What you add appears here.</p>}
-                <p><a href={`/content/book/${book.id}`}>Manage this book and its chapters</a></p>
+              <Uploader key={book.id} bookId={book.id} chapters={chapters as never} userId={u.id} local={localUploads} ready={storageReady} program={book.program} initialChapter={chapters.some((c) => c.id === Number(p.chapter)) ? Number(p.chapter) : 0} />
+              <div className="inbook">
+                <h3>What&apos;s in {book.series} {book.label}</h3>
+                <p className="muted">{chapters.filter((c) => company.some((m) => m.chapter_id === c.id)).length} of {chapters.length} chapters have materials. Press a chapter to add to it.</p>
+                <ol className="cmap">
+                  <li className={company.some((m) => m.kind === "ebook") ? "has" : "gap"}>
+                    <div><b>E-book</b><small>{company.some((m) => m.kind === "ebook") ? "Added" : "Not added yet: choose E-book as the type"}</small></div>
+                    <ul>{company.filter((m) => m.kind === "ebook").map((m) => <li key={m.id}><a href={`/view/${m.id}`}>{m.title}</a> <a className="edit" href={`/content/material/${m.id}`}>Edit</a></li>)}</ul>
+                  </li>
+                  {chapters.map((c, i) => {
+                    const list = company.filter((m) => m.chapter_id === c.id && m.kind !== "ebook");
+                    return (
+                      <li key={c.id} className={`${list.length ? "has" : "gap"} ${Number(p.chapter) === c.id ? "sel" : ""}`}>
+                        <a className="cname" href={`/content/upload?book=${book.id}&chapter=${c.id}#add`}><span>{i + 1}</span>{c.title}<small>{list.length ? `${list.length} ${list.length === 1 ? "file" : "files"}` : "Empty"}</small></a>
+                        {list.length > 0 && <ul>{list.map((m) => <li key={m.id}><a href={`/view/${m.id}`}>{m.title}</a> <span className="muted">{KINDS[m.kind]}{!m.in_class && ", hidden on smartboard"}</span> <a className="edit" href={`/content/material/${m.id}`}>Edit</a></li>)}</ul>}
+                      </li>
+                    );
+                  })}
+                  {company.some((m) => m.kind !== "ebook" && !chapters.some((c) => c.id === m.chapter_id)) && <li className="gap"><div><b>Not in a chapter</b><small>Edit these and choose a chapter</small></div><ul>{company.filter((m) => m.kind !== "ebook" && !chapters.some((c) => c.id === m.chapter_id)).map((m) => <li key={m.id}>{m.title} <a className="edit" href={`/content/material/${m.id}`}>Edit</a></li>)}</ul></li>}
+                </ol>
+                <p><a href={`/content/book/${book.id}`}>Edit the chapter list</a></p>
               </div>
             </div>
           ) : <p className="muted">Choose a book first.</p>}

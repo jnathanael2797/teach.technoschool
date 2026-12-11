@@ -18,21 +18,23 @@ export function Materials({ list, href }: { list: Row[]; href: (id: number) => s
   return <ul className="materials">{list.map((m) => <li key={m.id}><a href={href(m.id)} className={`mat k-${m.kind}`}><i>{KINDS[m.kind]}</i><b>{m.title}</b></a></li>)}</ul>;
 }
 export function Chapters({ chapters, materials, href, tick }: { chapters: Row[]; materials: Row[]; href: (id: number) => string; tick: boolean }) {
-  const whole = materials.filter((m) => !m.chapter_id);
+  const ebooks = materials.filter((m) => m.kind === "ebook");
+  const inChapter = (id: number) => materials.filter((m) => m.kind !== "ebook" && m.chapter_id === id);
+  const loose = materials.filter((m) => m.kind !== "ebook" && !chapters.some((c) => c.id === m.chapter_id));
   return (
     <div className="chapters">
-      {whole.length > 0 && <section><h2>Whole book</h2><Materials list={whole} href={href} /></section>}
+      <section className="ebooks"><h2>E-book</h2>{ebooks.length ? <Materials list={ebooks} href={href} /> : <p className="muted">The e-book for this book hasn&apos;t been added yet.</p>}</section>
       {chapters.map((c, i) => {
-        const list = materials.filter((m) => m.chapter_id === c.id);
+        const list = inChapter(c.id);
         return (
           <section key={c.id} id={`c${c.id}`}>
             {c.unit && c.unit !== chapters[i - 1]?.unit && <p className="unit">{c.unit}</p>}
             <div className="chead"><h3><span>{i + 1}</span>{c.title}</h3>{tick && <ChapterTick id={c.id} done={c.done} />}</div>
-            {list.length > 0 && <Materials list={list} href={href} />}
+            {list.length > 0 ? <Materials list={list} href={href} /> : <p className="muted nomat">No materials for this chapter yet.</p>}
           </section>
         );
       })}
-      {!chapters.length && !whole.length && <p className="empty">No materials in this book yet. You&apos;ll get a notice when they are added.</p>}
+      {loose.length > 0 && <section><h2>Other materials</h2><Materials list={loose} href={href} /></section>}
     </div>
   );
 }
