@@ -3,6 +3,7 @@ import { sha } from "@/lib/auth";
 import { setPassword } from "@/app/actions/account";
 import { ActionForm } from "@/components/forms";
 import { Gate } from "@/components/gate";
+import { Password } from "@/components/password";
 export const metadata = { title: "Choose a password", referrer: "no-referrer" as const };
 export default async function SetPassword({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
@@ -13,8 +14,8 @@ export default async function SetPassword({ params }: { params: Promise<{ token:
       <p>Your user ID is <b>{u.username}</b>. Choose a password to go with it.</p>
       <ActionForm action={setPassword.bind(null, token)} submit="Save password">
         <input type="hidden" name="username" autoComplete="username" value={u.username} readOnly />
-        <label>Password<input name="password" type="password" autoComplete="new-password" minLength={8} required /><small>At least 8 characters</small></label>
-        <label>Type it again<input name="again" type="password" autoComplete="new-password" required /></label>
+        <label>Password<Password name="password"  autoComplete="new-password" minLength={8} required /><small>At least 8 characters</small></label>
+        <label>Type it again<Password name="again"  autoComplete="new-password" required /></label>
       </ActionForm>
     </Gate>
   );

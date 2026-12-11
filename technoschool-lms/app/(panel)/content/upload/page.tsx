@@ -4,6 +4,7 @@ import { KINDS } from "@/lib/const";
 import { chaptersOf, getBook, materialsOf } from "@/lib/access";
 import { localUploads, storageReady } from "@/lib/files";
 import { Uploader } from "@/components/uploader";
+import { Guide } from "@/components/guide";
 export const metadata = { title: "Upload materials" };
 export default async function Upload({ searchParams }: { searchParams: Promise<{ series?: string; book?: string }> }) {
   const u = await requireRole("admin", "super_admin"), p = await searchParams;
@@ -17,6 +18,7 @@ export default async function Upload({ searchParams }: { searchParams: Promise<{
   return (
     <>
       <h1>Upload materials</h1>
+      {u.role === "admin" && <Guide u={u} />}
       <ol className="steps">
         <li className={sel ? "done" : "now"}>
           <h2>Choose the series</h2>

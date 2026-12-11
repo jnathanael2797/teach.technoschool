@@ -25,7 +25,7 @@ export function Chapters({ chapters, materials, href, tick }: { chapters: Row[];
       {chapters.map((c, i) => {
         const list = materials.filter((m) => m.chapter_id === c.id);
         return (
-          <section key={c.id}>
+          <section key={c.id} id={`c${c.id}`}>
             {c.unit && c.unit !== chapters[i - 1]?.unit && <p className="unit">{c.unit}</p>}
             <div className="chead"><h3><span>{i + 1}</span>{c.title}</h3>{tick && <ChapterTick id={c.id} done={c.done} />}</div>
             {list.length > 0 && <Materials list={list} href={href} />}

@@ -7,11 +7,11 @@ import { nowIST } from "@/lib/util";
 import { Reminders } from "@/components/teach";
 import { NavLinks } from "@/components/nav";
 
-const NAV: Record<Role, [string, string][]> = {
-  super_admin: [["/overview", "Overview"], ["/users", "Users"], ["/schools", "Schools"], ["/content/upload", "Upload materials"], ["/content", "All books"], ["/settings", "Settings"]],
-  admin: [["/content/upload", "Upload materials"], ["/content", "All books"]],
-  school: [["/school", "Overview"], ["/teachers", "Teachers"], ["/library", "Books"]],
-  teacher: [["/teach", "Today"], ["/library", "My books"], ["/timetable", "Timetable"]],
+const NAV: Record<Role, [string, string, string][]> = {
+  super_admin: [["/overview", "Overview", "home"], ["/users", "Users", "users"], ["/schools", "Schools", "school"], ["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"], ["/settings", "Settings", "gear"]],
+  admin: [["/content/upload", "Upload materials", "upload"], ["/content", "All books", "book"]],
+  school: [["/school", "Overview", "home"], ["/teachers", "Teachers", "users"], ["/library", "Books", "book"]],
+  teacher: [["/teach", "Today", "home"], ["/library", "My books", "book"], ["/timetable", "Timetable", "calendar"]],
 };
 // Plain links, not client-side ones: the browser must not keep these pages where a Back press in class could show them.
 export default async function Panel({ children }: { children: ReactNode }) {
@@ -22,7 +22,7 @@ export default async function Panel({ children }: { children: ReactNode }) {
     <div className="panel">
       <aside>
         <a href="/" className="logo"><img src="/logo.png" alt="TechnoSchool home" width={190} height={32} /></a>
-        <NavLinks links={[...NAV[u.role], ["/notices", fresh ? `Notices (${fresh} new)` : "Notices"], ["/account", "My account"]]} />
+        <NavLinks links={[...NAV[u.role], ["/notices", "Notices", "bell", fresh], ["/help", "Help", "help"], ["/account", "My account", "user"]]} />
         <div className="who"><b>{u.name}</b><span>{u.school_name ?? ROLE_NAME[u.role]}</span><form action="/api/logout" method="post"><button className="link">Sign out</button></form></div>
       </aside>
       <main>{children}</main>

@@ -4,9 +4,10 @@ import { KINDS } from "@/lib/const";
 import { day, when } from "@/lib/util";
 import { DayBars, Meter } from "@/components/charts";
 import { count } from "@/components/ui";
+import { Guide } from "@/components/guide";
 export const metadata = { title: "Overview" };
 export default async function Overview() {
-  await requireRole("super_admin");
+  const me = await requireRole("super_admin");
   const [n, days, coverage, kinds, schools, activity] = await Promise.all([
     one(`select (select count(*) from schools where active) schools,(select count(*) from users where role='teacher' and active) teachers,
       (select coalesce(sum(user_limit),0) from schools where active) places,(select count(*) from resources where school_id is null) materials,
@@ -31,6 +32,7 @@ export default async function Overview() {
   return (
     <>
       <div className="top"><h1>Overview</h1><div className="row"><a className="btn" href="/content/upload">Upload materials</a><a className="btn primary" href="/users/new">Create a user</a></div></div>
+      <Guide u={me} />
       <dl className="stats">
         <div><dt>Schools</dt><dd>{n!.schools}</dd><a href="/schools">See schools</a></div>
         <div><dt>Teachers</dt><dd>{n!.teachers}<small>of {n!.places} places</small></dd><a href="/users?role=teacher">See teachers</a></div>

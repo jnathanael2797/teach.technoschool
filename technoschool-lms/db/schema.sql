@@ -52,3 +52,4 @@ create index if not exists events_school on events(school_id, at);
 create index if not exists events_user on events(user_id, at);
 create table if not exists progress(user_id int references users(id) on delete cascade, chapter_id int references chapters(id) on delete cascade, done_at timestamptz not null default now(), primary key(user_id,chapter_id));
 create table if not exists mail_log(id serial primary key, to_email text not null, subject text not null, status text not null, error text not null default '', at timestamptz not null default now());
+alter table users add column if not exists guide_hidden boolean not null default false;
