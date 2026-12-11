@@ -15,7 +15,7 @@ export default async function LibraryBook({ params }: { params: Promise<{ id: st
     <>
       <p><a href="/library">All books</a></p>
       <div className="top"><h1>{b.series} {b.label}</h1>{u.role === "teacher" && <form action="/api/class/start" method="post"><input type="hidden" name="book" value={id} /><button className="btn go">Start class</button></form>}</div>
-      {u.role === "school" && <details className="box"><summary>Add your school&apos;s own material</summary><p className="muted">Only teachers at your school will see it.</p><Uploader bookId={id} chapters={chapters as never} userId={u.id} local={localUploads} ready={storageReady} /><ManageTable list={materials.filter((m) => m.school_id)} chapters={chapters} /></details>}
+      {u.role === "school" && <details className="box"><summary>Add your school&apos;s own material</summary><p className="muted">Only teachers at your school will see it.</p><Uploader bookId={id} chapters={chapters as never} userId={u.id} local={localUploads} ready={storageReady} program={b.program} /><ManageTable list={materials.filter((m) => m.school_id)} chapters={chapters} /></details>}
       <Chapters chapters={chapters} materials={materials} href={(m) => `/view/${m}`} tick={u.role === "teacher"} />
     </>
   );

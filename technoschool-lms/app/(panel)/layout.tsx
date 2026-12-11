@@ -8,8 +8,8 @@ import { Reminders } from "@/components/teach";
 import { NavLinks } from "@/components/nav";
 
 const NAV: Record<Role, [string, string][]> = {
-  super_admin: [["/overview", "Overview"], ["/schools", "Schools"], ["/content", "Books and materials"], ["/staff", "Staff"], ["/settings", "Settings"]],
-  admin: [["/content", "Books and materials"]],
+  super_admin: [["/overview", "Overview"], ["/users", "Users"], ["/schools", "Schools"], ["/content/upload", "Upload materials"], ["/content", "All books"], ["/settings", "Settings"]],
+  admin: [["/content/upload", "Upload materials"], ["/content", "All books"]],
   school: [["/school", "Overview"], ["/teachers", "Teachers"], ["/library", "Books"]],
   teacher: [["/teach", "Today"], ["/library", "My books"], ["/timetable", "Timetable"]],
 };

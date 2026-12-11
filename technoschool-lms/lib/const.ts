@@ -1,6 +1,6 @@
 export type Role = "super_admin" | "admin" | "school" | "teacher";
 export const ROLE_NAME: Record<Role, string> = { super_admin: "Super admin", admin: "Content admin", school: "School", teacher: "Teacher" };
-export const HOME: Record<Role, string> = { super_admin: "/overview", admin: "/content", school: "/school", teacher: "/teach" };
+export const HOME: Record<Role, string> = { super_admin: "/overview", admin: "/content/upload", school: "/school", teacher: "/teach" };
 export const KINDS: Record<string, string> = {
   ebook: "E-book", ppt: "Presentation", aid: "Teaching aid", cbt: "Computer based tutorial", template: "Practice template",
   worksheet: "Worksheet", test: "Practice test", video: "Project video", code: "Coding activity", guide: "Teacher guide",
