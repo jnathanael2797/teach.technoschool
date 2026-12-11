@@ -12,7 +12,7 @@ const ids = (f: FormData, k: string) => f.getAll(k).map(Number).filter(Number.is
 const refresh = () => revalidatePath("/", "layout");
 const mailNote = (sh: Share[]) => {
   const sent = sh.filter((x) => x.mail === "sent").length, bad = sh.filter((x) => x.mail === "failed" || x.mail === "off").length;
-  return bad ? " The email could not be sent, so share the link below yourself." : sent ? ` Login email sent${sent > 1 ? ` to ${sent} people` : ""}.` : " Share the login link below.";
+  return bad ? " Send the invite with the buttons below." : sent ? ` Login email sent${sent > 1 ? ` to ${sent} people` : ""}.` : " Share the login with the buttons below.";
 };
 
 async function freeUsername(q: Query, base: string) {

@@ -8,11 +8,17 @@ export function Shares({ list }: { list: Share[] }) {
     <ul className="shares">
       {list.map((s) => {
         const text = `TechnoSchool login for ${s.name}\nUser ID: ${s.username}\nChoose your password here (valid 7 days): ${s.link}`;
+        const subject = "Your TechnoSchool login";
+        const body = `Dear ${s.name},\n\nYour TechnoSchool account is ready.\n\nYour user ID: ${s.username}\n\nChoose your password with this link. It works once and is valid for 7 days:\n${s.link}\n\nAfter that, sign in at ${new URL(s.link).origin}/login\n\nTechnoSchool`;
+        const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(s.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const mailto = `mailto:${encodeURIComponent(s.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const status = s.mail === "sent" ? `Invite emailed to ${s.email}` : s.mail === "none" ? "No email address saved. Copy the login or send it by WhatsApp."
+          : s.mail === "skipped" ? "Not emailed yet. Send it with a button below." : "Automatic email isn't working yet, so send the invite with Gmail or your email app below.";
         return (
           <li key={s.username}>
-            <div><b>{s.name}</b><span>User ID: <b>{s.username}</b></span>
-              <span className="muted">{s.mail === "sent" ? `Emailed to ${s.email}` : s.mail === "none" ? "No email address" : s.mail === "skipped" ? "Not emailed" : "Email not sent"}</span></div>
+            <div><b>{s.name}</b><span>User ID: <b>{s.username}</b></span><span className="muted">{status}</span></div>
             <div className="row">
+              {s.email && s.mail !== "sent" && <><a className="btn small primary" target="_blank" rel="noreferrer" href={gmail}>Send invite with Gmail</a><a className="btn small" href={mailto}>Use my email app</a></>}
               <button type="button" className="btn small" onClick={async () => { await navigator.clipboard.writeText(text); setCopied(s.username); }}>{copied === s.username ? "Copied" : "Copy login"}</button>
               <a className="btn small" target="_blank" rel="noreferrer" href={`https://wa.me/?text=${encodeURIComponent(text)}`}>WhatsApp</a>
             </div>
